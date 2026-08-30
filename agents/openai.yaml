@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考资料转双链笔记"
+  short_description: "资料或概念调研生成 Obsidian 原子化双链笔记"
+  default_prompt: "Use $reference-to-linked-notes to research a concept or organize reference materials into a verified Obsidian linked-note knowledge base, starting with a draft for concept-only requests."
